@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Prova1_Gonzalez_Adrian</string>
+    <string name="jocs">Jocs</string>
+    <string name="plataformes">Plataformes</string>
+    <string name="games_list">Llista de Jocs</string>
+    <string name="platforms_list">Llista de Plataformes</string>
+    <string name="game_details">Detalls del Joc</string>
+    <string name="preferences">Preferències</string>
+    <string name="favorite">Favorit</string>
+</resources>
